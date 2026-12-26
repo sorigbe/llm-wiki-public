@@ -1,0 +1,17 @@
+---
+paths:
+  - "notes/**"
+---
+
+# Notiz: Namen
+
+Wie eine Notiz heißt, wie Dubletten und Aliase behandelt werden. Gilt für jede Notiz in `notes/`.
+
+## Namen
+
+- Dateiname = Begriff im Singular, wie er im Text steht: `Funktionale Abhängigkeit.md`. Keine Modulpräfixe, keine Nummern, kein Datum.
+- Je nach Form: **Prozeduren** als Tätigkeit (`Determinante berechnen.md`, `Relation in die 3NF überführen.md`), **Vergleiche** als „A oder B“, „A vs. B“ oder „X im Vergleich“ (`Normalisieren oder denormalisieren.md`), **Sätze** unter ihrem Namen (`Master-Theorem.md`).
+- **Themen-Notizen** tragen einen eigenen Namen und nie den Namen ihres wichtigsten Begriffs, weil es pro Name nur eine Datei gibt: Der Begriff „Normalisierung“ ist eine `begriff`-Notiz, das Thema heißt „Normalisierung relationaler Datenbanken“. Üblich sind Mehrzahl oder eine Erweiterung (`Binäre Suchbäume`, `Data Warehousing`). Das gilt auch für ein Thema, das in einem anderen Thema liegt.
+- Die einmal gewählte Schreibweise gilt vaultweit. Andere Bezeichnungen (Abkürzungen, englischer Begriff, Synonyme) stehen in `aliases`, nie in einer zweiten Datei. Beugung und Plural sind kein Alias: Dafür gibt es den Anzeigetext im Link. **In `aliases` steht nur zweierlei:** eine andere Bezeichnung derselben Sache oder der Name einer Einheit, die nach dem Zuschnitt keine eigene Notiz hat und in dieser Notiz erklärt wird (als Abschnitt oder mit anderen zusammen, etwa als Tabellenzeile). Ein verwandter oder bloß erwähnter Begriff ist kein Alias. Ist ein Name allein mehrdeutig (`Varianz` meint in der Statistik mehr als der gleichnamige Abschnitt im Bias-Varianz-Tradeoff), wird er kein Alias; ein Abschnittslink funktioniert auch ohne. Bekommt eine Einheit nach dem Zuschnitt (`klassifikation-schneiden.md`) eine eigene Notiz, bleibt sie nicht Alias einer anderen; bei Notizen im neuen Format gilt dafür die Regel „Geltung“. Mehr als fünf Aliase sind ein Zeichen, dass die Notiz mehrere Begriffe trägt. Ein Alias gehört genau einer Notiz; ein Oberbegriff, hinter dem zwei Notizen stehen, ist ein Thema (mindestens fünf Notizen) oder bleibt eine kurze Verweisnotiz. Sonst heißt dieselbe Sache bald `Normalisierung`, `Normalformen` und `DB-Normalisierung`, und das Netz zerfällt in Inseln.
+- **Dubletten:** Vor dem Anlegen `python3 -I ops/suche.py --dublette "Begriff"`: Es prüft Dateinamen und `aliases` über alle Fächer und nennt zu jedem Treffer das Fach. Gibt es den Begriff schon, auch in anderer Form, und ist es dieselbe Sache, wird ergänzt (bei Bedarf Formwechsel) und verlinkt, auch wenn die Quelle aus einem anderen Fach kommt: Die Notiz bleibt in ihrem Fach, das andere Fach verlinkt sie in seiner Themen-Notiz mit Begründung. Innerhalb eines Fachs gibt es nie zwei Notizen zum selben Begriff und nie denselben Alias in zwei Notizen; über Fächer hinweg dürfen sich Aliase überlappen.
+- **Homonyme:** Ist es nur derselbe Name für eine andere Sache (`Neuron` in Neuroscience und in der KI), bekommen beide Dateien einen Klammerzusatz mit dem Anzeigenamen des Fachs (`ops/faecher.md`): `Neuron (Neuroscience).md`, `Neuron (KI).md`. Überschrift und Linktext bleiben der Begriff: `[[Neuron (KI)|Neuron]]`. Kommt die zweite Notiz dazu, wird die erste umbenannt und ihre Links werden nachgezogen (`ops/notizwerkzeug.py`); beide verweisen mit einem Satz aufeinander („nicht zu verwechseln mit …“). Ist unklar, ob es dieselbe Sache ist, fragt der Ingest in einem Satz nach, statt zu raten.

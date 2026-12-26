@@ -1,0 +1,196 @@
+{
+  "Analysis": {
+    "mentales-modell": {
+      "datum": "2026-12-25",
+      "grund": "Neufassung mit durchgehendem Fahrtbeispiel; Gegenleser-Befunde und Nachprüfung eingearbeitet",
+      "hash": "069d20a40d26944e25efd380ddc728294869253dbf6ffd53498e1031e4542e86",
+      "status": "verbessert",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-25",
+      "grund": "Neufassung mit durchgehendem Fahrtbeispiel; Gegenleser-Befunde und Nachprüfung eingearbeitet",
+      "hash": "069d20a40d26944e25efd380ddc728294869253dbf6ffd53498e1031e4542e86",
+      "status": "verbessert",
+      "version": 1
+    },
+    "visualisierung": {
+      "datum": "2026-12-25",
+      "grund": "Zwei berechnete Grafiken (Sekanten und Tangente, Unter- und Obersumme) mit Begleittext; Gegenleser geprüft",
+      "hash": "049d25283746fa7cec1989ec0c30f279a65fddc9bf579a679a27de463739088a",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Grenzwert einer Folge": {
+    "verstaendlichkeit": {
+      "datum": "2026-12-23",
+      "grund": "Einleitung, einseitige Grenzwerte, Beweisschritte und Absätze korrigiert; Gegenleser geprüft",
+      "hash": "a2a5b414d1ed8bbac176c51479a1c8d896ed65cb4547b165d3c5b73a6b5846b7",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Gruppentheorie": {
+    "mentales-modell": {
+      "datum": "2026-12-24",
+      "grund": "Zwei auffindbare Abschnitte mit Kern, Normalteiler, Faktorgruppe; Lagrange und -1-Aussage präzisiert; Gegenleser nachgeprüft",
+      "hash": "98615942ecef5df28a9212173f68f7fcfdc782573a9aac23cc8b55aaa500557e",
+      "status": "verbessert",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-24",
+      "grund": "Zwei auffindbare Abschnitte mit Kern, Normalteiler, Faktorgruppe; Lagrange und -1-Aussage präzisiert; Gegenleser nachgeprüft",
+      "hash": "98615942ecef5df28a9212173f68f7fcfdc782573a9aac23cc8b55aaa500557e",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Hauptachsentransformation": {
+    "beweisidee": {
+      "datum": "2026-12-24",
+      "grund": "Beweisidee, Folgerung, Beispiel und Grenzen ergänzt bzw. berichtigt; Gegenleser nachgeprüft",
+      "hash": "a2c5f5828083f878c5f97e3f0429b96b882e5d9633dd649d8a565a3c6132426c",
+      "status": "verbessert",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-24",
+      "grund": "Beweisidee, Folgerung, Beispiel und Grenzen ergänzt bzw. berichtigt; Gegenleser nachgeprüft",
+      "hash": "a2c5f5828083f878c5f97e3f0429b96b882e5d9633dd649d8a565a3c6132426c",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Homomorphiesatz für Gruppen": {
+    "beweisidee": {
+      "datum": "2026-12-24",
+      "grund": "Entscheidender Schritt (Unabhängigkeit vom Vertreter) ist benannt und bewiesen",
+      "hash": "6b9d114050cf0c2d62e80d7998ccd329a01b9c902a534dec004d9727950a9210",
+      "status": "ausreichend",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-24",
+      "grund": "Faktorgruppe, Kern, Bild und Isomorphie erklärt und verlinkt; Gegenleser geprüft",
+      "hash": "6b9d114050cf0c2d62e80d7998ccd329a01b9c902a534dec004d9727950a9210",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Integrierbarkeit": {
+    "beweisidee": {
+      "datum": "2026-12-23",
+      "grund": "Einleitung, Beweisstrategie, (b) gegliedert, Schritt zur Integrierbarkeit und Gegenbeispiel begründet; Gegenleser geprüft",
+      "hash": "9e05d6229ea93e88a808ba131e95c9b3ee3fabfbde40a3c214212bdce2496780",
+      "status": "verbessert",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-23",
+      "grund": "Einleitung, Beweisstrategie, (b) gegliedert, Schritt zur Integrierbarkeit und Gegenbeispiel begründet; Gegenleser geprüft",
+      "hash": "9e05d6229ea93e88a808ba131e95c9b3ee3fabfbde40a3c214212bdce2496780",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Lineare Algebra": {
+    "mentales-modell": {
+      "datum": "2026-12-22",
+      "grund": "Neu konzipiert, Gegenleser mit Nachprüfung, dessen letzte drei lokale Punkte umgesetzt",
+      "hash": "555af33689fcef38a316f01b4865a220a4445c8e16646b4b3d39c90206bd0b03",
+      "status": "verbessert",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-22",
+      "grund": "Neu konzipiert, Gegenleser mit Nachprüfung, dessen letzte drei lokale Punkte umgesetzt",
+      "hash": "555af33689fcef38a316f01b4865a220a4445c8e16646b4b3d39c90206bd0b03",
+      "status": "verbessert",
+      "version": 1
+    },
+    "visualisierung": {
+      "datum": "2026-12-22",
+      "grund": "Neu konzipiert, Gegenleser mit Nachprüfung, dessen letzte drei lokale Punkte umgesetzt",
+      "hash": "555af33689fcef38a316f01b4865a220a4445c8e16646b4b3d39c90206bd0b03",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Monotone beschränkte Folgen": {
+    "beweisidee": {
+      "datum": "2026-12-23",
+      "grund": "Intuition, Beweisidee, Gliederung und a in [a0,c] ergänzt; Gegenleser geprüft",
+      "hash": "5faf7e874a5a77e5ccd523d0b6efa67d785f1c24060c3f3ee803084bbe1b1f1e",
+      "status": "verbessert",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-23",
+      "grund": "Intuition, Beweisidee, Gliederung und a in [a0,c] ergänzt; Gegenleser geprüft",
+      "hash": "5faf7e874a5a77e5ccd523d0b6efa67d785f1c24060c3f3ee803084bbe1b1f1e",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Normalform orthogonaler Abbildungen": {
+    "beweisidee": {
+      "datum": "2026-12-24",
+      "grund": "Entscheidende Schritte der Beweisidee und des Beweises begründet, Beispiel vervollständigt; Gegenleser nachgeprüft",
+      "hash": "547369aea073cd5b188c7e68b6a2e0833cb873e9b489fee5dc87091aa5dbec1f",
+      "status": "verbessert",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-24",
+      "grund": "Entscheidende Schritte der Beweisidee und des Beweises begründet, Beispiel vervollständigt; Gegenleser nachgeprüft",
+      "hash": "547369aea073cd5b188c7e68b6a2e0833cb873e9b489fee5dc87091aa5dbec1f",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Rechenregeln für O-Kalküle": {
+    "verstaendlichkeit": {
+      "datum": "2026-12-23",
+      "grund": "Voraussetzung, Regeln (a)-(d), Logarithmusschritt und Beispiel ergänzt; Gegenleser geprüft",
+      "hash": "e78e10ecdc04223bee84990741f1cf80c1512e7f9e3e4bcf95909f2e81f587d4",
+      "status": "verbessert",
+      "version": 1
+    }
+  },
+  "Reelle Funktionen": {
+    "mentales-modell": {
+      "datum": "2026-12-23",
+      "grund": "Zusammenhang-Abschnitt zählt Notiznamen auf, Übergänge Stetigkeit→Grenzwerte→Ableitung unerklärt, kein durchgehendes Beispiel, Einstiegsfragen sind Aufgaben",
+      "hash": "3b654f3ef328b98c905d8c06c02a63acec1b84432142ddb1ced7916fad2342a7",
+      "status": "befund",
+      "umfang": "neufassung",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-23",
+      "grund": "Zusammenhang-Abschnitt zählt Notiznamen auf, Übergänge Stetigkeit→Grenzwerte→Ableitung unerklärt, kein durchgehendes Beispiel, Einstiegsfragen sind Aufgaben",
+      "hash": "3b654f3ef328b98c905d8c06c02a63acec1b84432142ddb1ced7916fad2342a7",
+      "status": "befund",
+      "umfang": "neufassung",
+      "version": 1
+    }
+  },
+  "Satz von Cayley-Hamilton": {
+    "beweisidee": {
+      "datum": "2026-12-24",
+      "grund": "Schluss der Beweisidee führt von Unterraum und Blockgestalt zur Aussage; Gegenleser geprüft",
+      "hash": "04237bd8c9ea67ba44403a57923a19dff0f2a1433a502d2e91ac566ad6dfcf73",
+      "status": "verbessert",
+      "version": 1
+    },
+    "verstaendlichkeit": {
+      "datum": "2026-12-24",
+      "grund": "Schritte im Beweis, Beispiel und Grenzen nachvollziehbar",
+      "hash": "04237bd8c9ea67ba44403a57923a19dff0f2a1433a502d2e91ac566ad6dfcf73",
+      "status": "ausreichend",
+      "version": 1
+    }
+  }
+}

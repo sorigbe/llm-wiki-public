@@ -1,0 +1,312 @@
+filters:
+  and:
+    - file.inFolder("notes")
+    - file.ext == "md"
+formulas:
+  status: if(file.hasTag("stub"), "🟡 Stub", "✅")
+  eingehend: file.backlinks.length
+properties:
+  type:
+    displayName: Typ
+  thema:
+    displayName: Thema
+  formula.status:
+    displayName: Status
+  formula.eingehend:
+    displayName: Eingehende Links
+  aktualisiert:
+    displayName: Zuletzt bearbeitet
+views:
+  - type: table
+    name: Alle nach Typ
+    order:
+      - file.name
+      - type
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: formula.status
+        direction: DESC
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Nach Thema
+    filters: type != "thema" && note["ist-thema"] != true
+    groupBy:
+      property: thema
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: aktualisiert
+        direction: ASC
+  - type: table
+    name: Themen
+    filters: type == "thema" || note["ist-thema"] == true
+    order:
+      - file.name
+      - formula.eingehend
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Fakten
+    filters: type == "fakt"
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Konzepte
+    filters: type == "konzept"
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Prozeduren
+    filters: type == "prozedur"
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Lineare Algebra
+    filters: file.hasTag("lineare-algebra")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Analysis
+    filters: file.hasTag("analysis")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Statistik
+    filters: file.hasTag("statistik")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Machine Learning
+    filters: file.hasTag("machine-learning")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Datenbanken
+    filters: file.hasTag("datenbanken")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: SQL
+    filters: file.hasTag("sql")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Data Warehousing
+    filters: file.hasTag("data-warehousing")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Zeitreihen
+    filters: file.hasTag("zeitreihen")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Datenvisualisierung
+    filters: file.hasTag("datenvisualisierung")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Wirtschaftsinformatik
+    filters: file.hasTag("wirtschaftsinformatik")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Prozessmodellierung
+    filters: file.hasTag("prozessmodellierung")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Programmierung
+    filters: file.hasTag("programmierung")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Python
+    filters: file.hasTag("python")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Software Engineering
+    filters: file.hasTag("software-engineering")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Lernmethodik
+    filters: file.hasTag("lernmethodik")
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - thema
+      - formula.status
+      - aktualisiert
+    sort:
+      - property: aktualisiert
+        direction: DESC
+  - type: table
+    name: Stubs
+    filters: file.hasTag("stub")
+    order:
+      - file.name
+      - type
+      - thema
+      - formula.eingehend
+    sort:
+      - property: formula.eingehend
+        direction: DESC

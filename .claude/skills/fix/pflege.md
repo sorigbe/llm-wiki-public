@@ -1,0 +1,33 @@
+# Gezielte Bestandspflege
+
+Diese Modi ergänzen `heile` und `struktur`. Weder Ingest noch Migration ausführen. Keine Notiz anlegen, umbenennen, neu klassifizieren oder aufteilen. Quellen, INDEX, INGESTED und unbeteiligte Notizen bleiben unberührt. Keine verwaisten Quellen entfernen. Nie parallel zu Ingest oder einem zweiten schreibenden Pflegelauf arbeiten. Keine Commits, kein Push.
+
+## Format
+
+- `/fix format vorschau` zeigt den Plan ohne Schreiben. `/fix format` wendet alle eindeutigen Anpassungen an. `titel` und `überschriften` begrenzen auf Titel bzw. Abschnitte. Eine Form wie `satz` begrenzt auf diese Form. Filter lassen sich mit `vorschau` kombinieren.
+- Rufe `python3 ops/pflege.py format [alle|titel|abschnitte] [--form satz]` zuerst lesend auf. „überschriften“ entspricht `abschnitte`. Für Stichproben mit Kontext dient `--diff`. Fasse die Zahlen und typische Zweifelsfälle zusammen. Bei Vorschau hier enden, auch ohne LOG oder Gesundheitsbericht.
+- Bei Ausführung prüfe zuvor den Iststand mit `python3 ops/check.py` und `python3 ops/notizwerkzeug.py pruefen`. Verwende denselben Formatbefehl mit `--anwenden`. Nur das Skript ändert die Dateien. Prosa, Formeln, Code, Frontmatter und Fachinhalt bleiben erhalten. Keine Quelle, kein Gegenleser, kein Mengenlimit. Eine eindeutige Titeländerung kann trotz unklarem Abschnitt erfolgen.
+- Wiederhole beide Prüfungen und die Vorschau. Melde neue Befunde und zurückgestellte Abschnittsänderungen. Bei Konflikten nicht überschreiben. Keine weiteren Reparaturen anschließen. Schließe wie unten beschrieben ab.
+
+## Didaktik
+
+`/fix didaktik` bearbeitet höchstens fünf Notizen, bestätigte Befunde zuerst. Für eine andere Anzahl oder Auswahl gelten die gemeinsamen Filter in `ops/formatstand.md`. `/fix didaktik satz 5`, `/fix didaktik rechenverfahren 10`, `/fix didaktik "K-Means"` und `/fix didaktik thema "Lineare Algebra"` sind zulässig. Mit `/fix didaktik --status befund` ausschließlich dokumentierte Lücken bearbeiten. Keine Auffüllung außerhalb der Auswahl. Bearbeite nacheinander. Nur bei ausdrücklich gewähltem Status zurückgestellte Fälle erneut prüfen. Bei `--status befund` zuerst die angezeigten Ziele korrigieren, sonstige Urteile für einen neuen Textstand nur nach erneuter Prüfung übernehmen.
+
+1. Wähle mit `python3 ops/pflege.py didaktik` und den Filtern aus. Überspringe Notizen mit aktuellem Neufassungsbefund, damit eine lokale Änderung diesen nicht entwertet. Lies den didaktischen Auftrag in `.claude/skills/ingest/reference/templates.md`, das jeweilige Gerüst und die einschlägigen Schreibregeln. Lies die Notiz vollständig, bei Bedarf verlinkte Stellen. Prüfe, ob der angezeigte Hash aktuell ist. Halte den Ausgangstext für den Vergleich im laufenden Auftrag fest. Andere lokale Änderungen bleiben erhalten.
+2. Prüfe die aufgeführten offenen Ziele und Befunde. Bei technischen Hinweisen (etwa Einleitung, Außenbezug oder Link im Satz) prüfe auch die konkrete Stelle. Ein bereits nachvollziehbarer Schritt braucht keine zweite Erklärung. Erkläre etwa die Strategie eines Beweises nur dann zusätzlich, wenn der Einstieg sonst schwer verständlich bleibt. Ein fehlender optionaler Abschnitt oder eine fehlende Grafik allein begründet keine Änderung.
+3. Ergänze oder korrigiere gezielt nur die betreffende Passage. Der vorhandene Beweis, die Rechnung oder das Beispiel reicht oft als Grundlage. Lies bei Zweifeln an Voraussetzungen, Konventionen oder Fachinhalt nur die relevante Quellenstelle. Reicht das nicht, stelle den betreffenden Punkt mit konkretem Grund zurück. Keine fachliche Rekonstruktion auf Verdacht. Erfordert der Gedankengang eine Neufassung, dokumentiere den Befund mit `--umfang neufassung`. Formwechsel und Migration bleiben getrennt. Setze `aktualisiert` nur bei inhaltlicher Änderung.
+4. Bei Änderungen beauftrage `wiki-gegenleser` im Vordergrund im Modus „Didaktik“ mit Pfad, Prüfziel, ursprünglicher und neuer Passage sowie gegebenenfalls Quellenstelle. Warte auf das Urteil, korrigiere konkrete Mängel und prüfe nach. Bleibt die Änderung unsicher, nimm nur deine eigene Passage zurück und dokumentiere die Rückstellung. Ohne Änderung genügt eine begründete Bewertung der geprüften Ziele.
+5. Prüfe die geänderten Notizen und ihre Abschnittslinks mit `python3 ops/check.py` und `python3 ops/notizwerkzeug.py pruefen` gegen den Ausgangsstand. Protokolliere die Ergebnisse je Notiz und Ziel nach `ops/formatstand.md` erst für den endgültigen Text. Nicht geprüfte Ziele bleiben offen. Nach Änderungen stets alle bereits gemeldeten Befunde derselben Notiz berücksichtigen.
+
+## Neufassung
+
+`/fix neufassung "Lineare Algebra" Schwerpunkt Einstieg` bearbeitet genau den genannten Titel und Schwerpunkt. Ohne Titel wähle mit `python3 ops/pflege.py didaktik --umfang neufassung --limit 1` eine bestätigte Neufassung. Bei leerer Auswahl endet der Lauf. `--status befund` verlangt auch bei genanntem Titel einen passenden Befund. Ein ausdrücklich gewünschter Titel kann sonst unabhängig vom Prüfstand neu beurteilt werden.
+
+1. Ermittle mit `python3 ops/pflege.py didaktik --notiz "Titel" --status alle` den Stand und alle bisherigen Ziele. Prüfe wie bei Didaktik den Ausgangstext, das Gerüst, die Regeln und die technischen Befunde. Lies bei Themen auch `reference/themen.md` des Ingests. Nutze gezielt verlinkte Markdown-Passagen. Nur bei fachlicher Unsicherheit die betreffende Quellenstelle nachschlagen, andernfalls keine PDF öffnen. Unklärbares zurückstellen.
+2. Entwirf aus dem heutigen Wissen einen verständlichen Zugang, unabhängig von der bisherigen Reihenfolge. Was soll sich erklären lassen, welche Idee verbindet die Teile und welches Beispiel trägt sie? Vergleiche mit dem Bestand. Behalte Gelungenes. Schreibe bei erkennbarem Gewinn den Einstieg, zusammenhängende Abschnitte oder bei Bedarf die ganze Notiz neu. Ohne Gewinn bleibt der Text unverändert.
+3. Bewahre fachliche Aussagen, Definitionen, Konventionen, Quellen, Metadaten, Grafiken und gültige Linkziele einschließlich eingehender Abschnittslinks. Prüfe unmittelbar vor dem Schreiben den Ausgangsstand. Bei Konflikten abbrechen. Setze nur bei Textänderung `aktualisiert`.
+4. Folge Didaktik Schritt 4 und 5. Gib dem Gegenleser den Auftrag „Didaktik – Neufassung“, Ziel, Ausgangsfassung und Entwurf. Bei fehlendem Urteil oder neuen, ungelösten Fehlern keine unsichere Änderung übernehmen. Prüfe alle bisherigen Befunde am Endtext und dokumentiere fortbestehende mit ihrem Umfang. Keine pauschale Freigabe ungeprüfter Ziele.
+
+## Abschluss
+
+Bei Änderungen LOG mit Tag `fix`, Modus, Auswahl, Anzahl der Änderungen und Rückstellungen. Danach `python3 ops/check.py --gesundheit`. Berichte knapp über ausgeführte und ausgelassene Änderungen, Prüfungen und offene Punkte. Damit endet der Lauf.

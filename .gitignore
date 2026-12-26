@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Obsidian — Workspace-Cache (ändert sich bei jedem Dateiöffnen, kein Mehrwert zu tracken)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian — Graph-Ansicht (Filter, Zoom, Kräfte): Obsidian schreibt sie bei jeder Nutzung neu
+.obsidian/graph.json
+
+# Was bewusst NICHT ignoriert wird:
+# raw/       — im öffentlichen Repo ignoriert (siehe unten)
+# notes/, bases/ — Wissen und Ansichten, immer tracken
+# ops/        — Systemzustand (INDEX, LOG, INGESTED), immer tracken
+# .claude/    — Skills, Rules, Agents, immer tracken
+# .obsidian/app.json, appearance.json, core-plugins.json — Obsidian-Config, wertvoll
+
+# Python-Cache von ops/check.py
+__pycache__/
+
+# Claude Code — persönliche Berechtigungen, nicht teilen
+.claude/settings.local.json
+
+# Quellen bleiben lokal (Urheberrecht)
+raw/*
+!raw/.gitkeep

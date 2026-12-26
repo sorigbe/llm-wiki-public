@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/usr/local/bin/python3 ops/check.py*)",
+      "Bash(python3 ops/check.py*)",
+      "Bash(python3 ops/dossier.py*)",
+      "Bash(python3 ops/suche.py*)",
+      "Bash(python3 ops/notizwerkzeug.py*)",
+      "Bash(pdftotext *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git status *)",
+      "Bash(shasum -a 256 *)"
+    ]
+  }
+}
