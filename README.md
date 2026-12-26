@@ -23,3 +23,7 @@ Ein Wissensnetz in [Obsidian](https://obsidian.md), das [Claude Code](https://cl
 
 - Das Repo enthält nur einen Ausschnitt der Notizen. Links auf Notizen außerhalb der Beispiele laufen ins Leere.
 - Die Quellen selbst sind aus urheberrechtlichen Gründen nicht enthalten. Das Feld `quelle` nennt, woraus eine Notiz entstanden ist. Zitate daraus bleiben Eigentum ihrer Urheber.
+
+## Verwandtes Projekt
+
+[study-system](https://github.com/sorigbe/study-system): ein Studienbegleiter auf Basis von Claude Code, der dieses Wiki als optionale Wissensbasis nutzen kann.
